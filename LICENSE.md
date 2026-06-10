@@ -1,4 +1,4 @@
-# 
+# VIP 3D Path Planning AI ferramentas. Com aprendizado por reforço e extração de recursos — otimizado para máximo desempenho.
 
 
 
